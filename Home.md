@@ -4,7 +4,7 @@ Welcome to the Wiki for QUantitative Imaging Tools, a collection of C++ programs
 
 ## Programs
 ### DESPOT
-[qidespot1] qidespot1hifi qidespot2 qidespot2fm qimcdespot
+[[qidespot1|qidespot1]] qidespot1hifi qidespot2 qidespot2fm qimcdespot
 ### B1 Mapping
 qiafi
 ### Other
