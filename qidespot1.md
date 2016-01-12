@@ -27,6 +27,13 @@ The input file should consist of a single nifti file containing at least 2 volum
 
 When the program runs, it will prompt you to enter the flip-angles corresponding to each volume and the TR used. You can put these in a text file and use the Unix redirection operator (<) to simplify use.
 
+## Outputs
+
+* D1_T1.nii - the T1 map
+* D1_PD.nii - the Proton Density, also called M_0 in the literature
+
+Both files can have a changed prefix with the -o option.
+
 ## Important Options
 ### --algo, -a
 
