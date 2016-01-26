@@ -24,6 +24,9 @@ There are two input files. The first must be an SPGR image containing at least 2
 
 When the program runs, it will prompt you to enter the SPGR acquisition parameters followed by the IR-SPGR parameters. You can put these in a text file and use the Unix redirection operator (<) to simplify use.
 
+* Important note: DESPOT1-HIFI was developed on GE scanners and requires the number of Spatial Locations (SLOCs, sane people would call this slices or the 2nd phase encode direction) as one of the input parameters. This must be as entered on the console. The GE recon drops 4 slices, so this number is most probably the Z-dimension of your raw IR-SPGR image + 4.
+* Important note 2: The input SPGR and IR-SPGR images must have the same dimensions. This likely means you will have to resample the IR-SPGR image as many protocols acquire it at lower resolution to save time. Do not use the resampled image dimensions to work out the number of SLOCs (see important note 1).
+
 ## Outputs
 
 * HIFI_T1.nii - the T1 map
